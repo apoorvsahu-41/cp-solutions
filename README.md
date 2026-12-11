@@ -1,1 +1,11 @@
-# cp-solutions
+# Competitive Programming Solutions
+
+Automated solution tracker powered by **[CPBase](https://github.com/)**.
+
+### Solved Problems
+
+<!-- cpbase-table-start -->
+| Platform | Problem ID | Title | Language | Time | Memory | Date |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| Codeforces | [1471A](https://codeforces.com/contest/1471/problem/A) | [1471A - 1471A - Strange Partition](Codeforces/1471/1471A - 1471A - Strange Partition) | `C++23 (GCC 14-64, msys2)` | - | - | 2026-12-11 |
+<!-- cpbase-table-end -->
