@@ -1,0 +1,21 @@
+{
+  "platform": "codeforces",
+  "problemId": "2295A",
+  "problemTitle": "A - Keys and Lockers",
+  "problemUrl": "https://codeforces.com/contest/2295/problem/A",
+  "contestId": "2295",
+  "rating": null,
+  "tags": [
+    "Codeforces"
+  ],
+  "timeLimit": null,
+  "memoryLimit": null,
+  "submission": {
+    "submissionId": "401698830",
+    "verdict": "Accepted",
+    "language": "C++23 (GCC 14-64, msys2)",
+    "executionTime": null,
+    "memoryUsed": null,
+    "submittedAt": "2026-12-11T14:53:34.294Z"
+  }
+}
