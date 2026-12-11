@@ -1,0 +1,21 @@
+{
+  "platform": "codeforces",
+  "problemId": "1537B",
+  "problemTitle": "1537B - Bad Boy",
+  "problemUrl": "https://codeforces.com/contest/1537/problem/B",
+  "contestId": "1537",
+  "rating": null,
+  "tags": [
+    "Codeforces"
+  ],
+  "timeLimit": null,
+  "memoryLimit": null,
+  "submission": {
+    "submissionId": "401676177",
+    "verdict": "Accepted",
+    "language": "C++23 (GCC 14-64, msys2)",
+    "executionTime": null,
+    "memoryUsed": null,
+    "submittedAt": "2026-12-11T12:17:28.139Z"
+  }
+}
