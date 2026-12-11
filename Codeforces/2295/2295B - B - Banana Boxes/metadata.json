@@ -1,0 +1,21 @@
+{
+  "platform": "codeforces",
+  "problemId": "2295B",
+  "problemTitle": "B - Banana Boxes",
+  "problemUrl": "https://codeforces.com/contest/2295/problem/B",
+  "contestId": "2295",
+  "rating": null,
+  "tags": [
+    "Codeforces"
+  ],
+  "timeLimit": null,
+  "memoryLimit": null,
+  "submission": {
+    "submissionId": "401716320",
+    "verdict": "Accepted",
+    "language": "C++23 (GCC 14-64, msys2)",
+    "executionTime": null,
+    "memoryUsed": null,
+    "submittedAt": "2026-12-11T15:07:00.697Z"
+  }
+}
