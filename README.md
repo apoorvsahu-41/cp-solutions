@@ -9,4 +9,5 @@ Automated solution tracker powered by **[CPBase](https://github.com/)**.
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | Codeforces | [1471A](https://codeforces.com/contest/1471/problem/A) | [1471A - 1471A - Strange Partition](Codeforces/1471/1471A - 1471A - Strange Partition) | `C++23 (GCC 14-64, msys2)` | - | - | 2026-12-11 |
 | Codeforces | [2295A](https://codeforces.com/contest/2295/problem/A) | [2295A - A - Keys and Lockers](Codeforces/2295/2295A - A - Keys and Lockers) | `C++23 (GCC 14-64, msys2)` | - | - | 2026-12-11 |
+| Codeforces | [2295B](https://codeforces.com/contest/2295/problem/B) | [2295B - B - Banana Boxes](Codeforces/2295/2295B - B - Banana Boxes) | `C++23 (GCC 14-64, msys2)` | - | - | 2026-12-11 |
 <!-- cpbase-table-end -->
