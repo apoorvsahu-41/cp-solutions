@@ -11,4 +11,5 @@ Automated solution tracker powered by **[CPBase](https://github.com/)**.
 | Codeforces | [2295A](https://codeforces.com/contest/2295/problem/A) | [2295A - A - Keys and Lockers](Codeforces/2295/2295A - A - Keys and Lockers) | `C++23 (GCC 14-64, msys2)` | - | - | 2026-12-11 |
 | Codeforces | [2295B](https://codeforces.com/contest/2295/problem/B) | [2295B - B - Banana Boxes](Codeforces/2295/2295B - B - Banana Boxes) | `C++23 (GCC 14-64, msys2)` | - | - | 2026-12-11 |
 | Codeforces | [2295C](https://codeforces.com/contest/2295/problem/C) | [2295C - C - Tedious Problem](Codeforces/2295/2295C - C - Tedious Problem) | `C++23 (GCC 14-64, msys2)` | - | - | 2026-12-11 |
+| Codeforces | [1373B](https://codeforces.com/contest/1373/problem/B) | [1373B - 1373B - 01 Game](Codeforces/1373/1373B - 1373B - 01 Game) | `C++23 (GCC 14-64, msys2)` | - | - | 2026-12-12 |
 <!-- cpbase-table-end -->
