@@ -1,0 +1,21 @@
+{
+  "platform": "codeforces",
+  "problemId": "1593B",
+  "problemTitle": "1593B - Make it Divisible by 25",
+  "problemUrl": "https://codeforces.com/contest/1593/problem/B",
+  "contestId": "1593",
+  "rating": null,
+  "tags": [
+    "Codeforces"
+  ],
+  "timeLimit": null,
+  "memoryLimit": null,
+  "submission": {
+    "submissionId": "399054258",
+    "verdict": "Accepted",
+    "language": "C++23 (GCC 14-64, msys2)",
+    "executionTime": null,
+    "memoryUsed": null,
+    "submittedAt": "2026-12-12T17:42:44.713Z"
+  }
+}
