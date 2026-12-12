@@ -1,0 +1,21 @@
+{
+  "platform": "codeforces",
+  "problemId": "1582B",
+  "problemTitle": "1582B - Luntik and Subsequences",
+  "problemUrl": "https://codeforces.com/contest/1582/problem/B",
+  "contestId": "1582",
+  "rating": null,
+  "tags": [
+    "Codeforces"
+  ],
+  "timeLimit": null,
+  "memoryLimit": null,
+  "submission": {
+    "submissionId": "399221036",
+    "verdict": "Accepted",
+    "language": "C++23 (GCC 14-64, msys2)",
+    "executionTime": null,
+    "memoryUsed": null,
+    "submittedAt": "2026-12-12T17:42:52.935Z"
+  }
+}
