@@ -1,0 +1,21 @@
+{
+  "platform": "codeforces",
+  "problemId": "1883C",
+  "problemTitle": "1883C - Raspberries",
+  "problemUrl": "https://codeforces.com/contest/1883/problem/C",
+  "contestId": "1883",
+  "rating": null,
+  "tags": [
+    "Codeforces"
+  ],
+  "timeLimit": null,
+  "memoryLimit": null,
+  "submission": {
+    "submissionId": "401971153",
+    "verdict": "Accepted",
+    "language": "C++23 (GCC 14-64, msys2)",
+    "executionTime": null,
+    "memoryUsed": null,
+    "submittedAt": "2026-12-13T09:42:43.657Z"
+  }
+}
