@@ -1,0 +1,21 @@
+{
+  "platform": "codeforces",
+  "problemId": "1559A",
+  "problemTitle": "1559A - Mocha and Math",
+  "problemUrl": "https://codeforces.com/contest/1559/problem/A",
+  "contestId": "1559",
+  "rating": null,
+  "tags": [
+    "Codeforces"
+  ],
+  "timeLimit": null,
+  "memoryLimit": null,
+  "submission": {
+    "submissionId": "399394063",
+    "verdict": "Accepted",
+    "language": "C++23 (GCC 14-64, msys2)",
+    "executionTime": null,
+    "memoryUsed": null,
+    "submittedAt": "2026-12-13T09:28:28.953Z"
+  }
+}
