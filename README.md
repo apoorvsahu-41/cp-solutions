@@ -14,4 +14,5 @@ Automated solution tracker powered by **[CPBase](https://github.com/)**.
 | Codeforces | [1373B](https://codeforces.com/contest/1373/problem/B) | [1373B - 1373B - 01 Game](Codeforces/1373/1373B - 1373B - 01 Game) | `C++23 (GCC 14-64, msys2)` | - | - | 2026-12-12 |
 | Codeforces | [1913B](https://codeforces.com/contest/1913/problem/B) | [1913B - B - Swap and Delete](Codeforces/1913/1913B - B - Swap and Delete) | `C++23 (GCC 14-64, msys2)` | - | - | 2026-12-12 |
 | Codeforces | [1559A](https://codeforces.com/contest/1559/problem/A) | [1559A - 1559A - Mocha and Math](Codeforces/1559/1559A - 1559A - Mocha and Math) | `C++23 (GCC 14-64, msys2)` | - | - | 2026-12-13 |
+| Codeforces | [1475A](https://codeforces.com/contest/1475/problem/A) | [1475A - 1475A - Odd Divisor](Codeforces/1475/1475A - 1475A - Odd Divisor) | `C++23 (GCC 14-64, msys2)` | - | - | 2026-12-13 |
 <!-- cpbase-table-end -->
