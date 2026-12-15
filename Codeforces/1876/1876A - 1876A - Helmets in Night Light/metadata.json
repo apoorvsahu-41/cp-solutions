@@ -1,0 +1,21 @@
+{
+  "platform": "codeforces",
+  "problemId": "1876A",
+  "problemTitle": "1876A - Helmets in Night Light",
+  "problemUrl": "https://codeforces.com/contest/1876/problem/A",
+  "contestId": "1876",
+  "rating": null,
+  "tags": [
+    "Codeforces"
+  ],
+  "timeLimit": null,
+  "memoryLimit": null,
+  "submission": {
+    "submissionId": "402278306",
+    "verdict": "Accepted",
+    "language": "C++23 (GCC 14-64, msys2)",
+    "executionTime": null,
+    "memoryUsed": null,
+    "submittedAt": "2026-12-15T11:05:06.350Z"
+  }
+}
