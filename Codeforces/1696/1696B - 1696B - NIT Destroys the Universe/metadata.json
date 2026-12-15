@@ -1,0 +1,21 @@
+{
+  "platform": "codeforces",
+  "problemId": "1696B",
+  "problemTitle": "1696B - NIT Destroys the Universe",
+  "problemUrl": "https://codeforces.com/contest/1696/problem/B",
+  "contestId": "1696",
+  "rating": null,
+  "tags": [
+    "Codeforces"
+  ],
+  "timeLimit": null,
+  "memoryLimit": null,
+  "submission": {
+    "submissionId": "397143466",
+    "verdict": "Accepted",
+    "language": "C++23 (GCC 14-64, msys2)",
+    "executionTime": null,
+    "memoryUsed": null,
+    "submittedAt": "2026-12-15T11:04:48.653Z"
+  }
+}
