@@ -1,0 +1,21 @@
+{
+  "platform": "codeforces",
+  "problemId": "2295B",
+  "problemTitle": "2295B - Banana Boxes",
+  "problemUrl": "https://codeforces.com/contest/2295/problem/B",
+  "contestId": "2295",
+  "rating": null,
+  "tags": [
+    "Codeforces"
+  ],
+  "timeLimit": null,
+  "memoryLimit": null,
+  "submission": {
+    "submissionId": "402278594",
+    "verdict": "Accepted",
+    "language": "PyPy 3-64",
+    "executionTime": null,
+    "memoryUsed": null,
+    "submittedAt": "2026-12-15T11:04:20.612Z"
+  }
+}
