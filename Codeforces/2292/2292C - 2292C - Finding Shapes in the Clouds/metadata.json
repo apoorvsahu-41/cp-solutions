@@ -1,0 +1,21 @@
+{
+  "platform": "codeforces",
+  "problemId": "2292C",
+  "problemTitle": "2292C - Finding Shapes in the Clouds",
+  "problemUrl": "https://codeforces.com/contest/2292/problem/C",
+  "contestId": "2292",
+  "rating": null,
+  "tags": [
+    "Codeforces"
+  ],
+  "timeLimit": null,
+  "memoryLimit": null,
+  "submission": {
+    "submissionId": "400061343",
+    "verdict": "Accepted",
+    "language": "C++23 (GCC 14-64, msys2)",
+    "executionTime": null,
+    "memoryUsed": null,
+    "submittedAt": "2026-12-15T11:03:48.606Z"
+  }
+}
