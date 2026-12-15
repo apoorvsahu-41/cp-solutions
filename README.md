@@ -18,4 +18,5 @@ Automated solution tracker powered by **[CPBase](https://github.com/)**.
 | Codeforces | [2292B](https://codeforces.com/contest/2292/problem/B) | [2292B - 2292B - Grapefruit Juice](Codeforces/2292/2292B - 2292B - Grapefruit Juice) | `C++23 (GCC 14-64, msys2)` | - | - | 2026-12-15 |
 | Codeforces | [1665B](https://codeforces.com/contest/1665/problem/B) | [1665B - 1665B - Array Cloning Technique](Codeforces/1665/1665B - 1665B - Array Cloning Technique) | `C++23 (GCC 14-64, msys2)` | - | - | 2026-12-15 |
 | Codeforces | [1543A](https://codeforces.com/contest/1543/problem/A) | [1543A - 1543A - Exciting Bets](Codeforces/1543/1543A - 1543A - Exciting Bets) | `C++23 (GCC 14-64, msys2)` | - | - | 2026-12-15 |
+| Codeforces | [1876A](https://codeforces.com/contest/1876/problem/A) | [1876A - 1876A - Helmets in Night Light](Codeforces/1876/1876A - 1876A - Helmets in Night Light) | `C++23 (GCC 14-64, msys2)` | - | - | 2026-12-15 |
 <!-- cpbase-table-end -->
