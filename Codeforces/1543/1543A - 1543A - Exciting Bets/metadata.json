@@ -1,0 +1,21 @@
+{
+  "platform": "codeforces",
+  "problemId": "1543A",
+  "problemTitle": "1543A - Exciting Bets",
+  "problemUrl": "https://codeforces.com/contest/1543/problem/A",
+  "contestId": "1543",
+  "rating": null,
+  "tags": [
+    "Codeforces"
+  ],
+  "timeLimit": null,
+  "memoryLimit": null,
+  "submission": {
+    "submissionId": "399440020",
+    "verdict": "Accepted",
+    "language": "C++23 (GCC 14-64, msys2)",
+    "executionTime": null,
+    "memoryUsed": null,
+    "submittedAt": "2026-12-15T11:03:59.656Z"
+  }
+}
