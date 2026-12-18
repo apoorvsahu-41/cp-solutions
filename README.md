@@ -21,4 +21,5 @@ Automated solution tracker powered by **[CPBase](https://github.com/)**.
 | Codeforces | [1876A](https://codeforces.com/contest/1876/problem/A) | [1876A - 1876A - Helmets in Night Light](Codeforces/1876/1876A - 1876A - Helmets in Night Light) | `C++23 (GCC 14-64, msys2)` | - | - | 2026-12-15 |
 | Codeforces | [1859B](https://codeforces.com/contest/1859/problem/B) | [1859B - 1859B - Olya and Game with Arrays](Codeforces/1859/1859B - 1859B - Olya and Game with Arrays) | `C++23 (GCC 14-64, msys2)` | - | - | 2026-12-16 |
 | Codeforces | [1840C](https://codeforces.com/contest/1840/problem/C) | [1840C - 1840C - Ski Resort](Codeforces/1840/1840C - 1840C - Ski Resort) | `C++23 (GCC 14-64, msys2)` | - | - | 2026-12-17 |
+| Codeforces | [1093A](https://codeforces.com/contest/1093/problem/A) | [1093A - 1093A - Dice Rolling](Codeforces/1093/1093A - 1093A - Dice Rolling) | `C++23 (GCC 14-64, msys2)` | - | - | 2026-12-18 |
 <!-- cpbase-table-end -->
