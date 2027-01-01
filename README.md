@@ -31,4 +31,5 @@ Automated solution tracker powered by **[CPBase](https://github.com/)**.
 | Codeforces | [326175A](https://codeforces.com/contest/326175/problem/A) | [326175A - A - Winter Sale](Codeforces/326175/326175A - A - Winter Sale) | `C++23 (GCC 14-64, msys2)` | - | - | 2027-01-01 |
 | Codeforces | [219158N](https://codeforces.com/contest/219158/problem/N) | [219158N - N - Char](Codeforces/219158/219158N - N - Char) | `C++23 (GCC 14-64, msys2)` | - | - | 2027-01-01 |
 | Codeforces | [219158J](https://codeforces.com/contest/219158/problem/J) | [219158J - J - Multiples](Codeforces/219158/219158J - J - Multiples) | `C++23 (GCC 14-64, msys2)` | - | - | 2027-01-01 |
+| Codeforces | [219158U](https://codeforces.com/contest/219158/problem/U) | [219158U - U - Float or int](Codeforces/219158/219158U - U - Float or int) | `C++23 (GCC 14-64, msys2)` | - | - | 2027-01-01 |
 <!-- cpbase-table-end -->
