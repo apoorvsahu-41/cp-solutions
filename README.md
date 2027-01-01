@@ -23,4 +23,5 @@ Automated solution tracker powered by **[CPBase](https://github.com/)**.
 | Codeforces | [1840C](https://codeforces.com/contest/1840/problem/C) | [1840C - 1840C - Ski Resort](Codeforces/1840/1840C - 1840C - Ski Resort) | `C++23 (GCC 14-64, msys2)` | - | - | 2026-12-17 |
 | Codeforces | [1093A](https://codeforces.com/contest/1093/problem/A) | [1093A - 1093A - Dice Rolling](Codeforces/1093/1093A - 1093A - Dice Rolling) | `C++23 (GCC 14-64, msys2)` | - | - | 2026-12-18 |
 | Codeforces | [219158L](https://codeforces.com/contest/219158/problem/L) | [219158L - L - The Brothers](Codeforces/219158/219158L - L - The Brothers) | `C++23 (GCC 14-64, msys2)` | - | - | 2027-01-01 |
+| Codeforces | [219158G](https://codeforces.com/contest/219158/problem/G) | [219158G - G - Summation from 1 to N](Codeforces/219158/219158G - G - Summation from 1 to N) | `C++23 (GCC 14-64, msys2)` | - | - | 2027-01-01 |
 <!-- cpbase-table-end -->
