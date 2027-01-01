@@ -1,0 +1,21 @@
+{
+  "platform": "codeforces",
+  "problemId": "326175H",
+  "problemTitle": "H - Data Type Guessing",
+  "problemUrl": "https://codeforces.com/contest/326175/problem/H",
+  "contestId": "326175",
+  "rating": null,
+  "tags": [
+    "Codeforces"
+  ],
+  "timeLimit": null,
+  "memoryLimit": null,
+  "submission": {
+    "submissionId": "404265993",
+    "verdict": "Accepted",
+    "language": "C++23 (GCC 14-64, msys2)",
+    "executionTime": null,
+    "memoryUsed": null,
+    "submittedAt": "2027-01-01T11:04:51.845Z"
+  }
+}
