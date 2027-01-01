@@ -1,0 +1,1 @@
+#include <bits/stdc++.h>using namespace std; void solve() {    string a{}, b{}, c{}, d{};    cin>>a>>b>>c>>d;     if(b==d){        cout<<"ARE Brothers"<<"\n";    }    else{        cout<<"NOT"<<"\n";    }}   int main() {    ios_base::sync_with_stdio(false);    cin.tie(NULL);        solve();         return 0;}
