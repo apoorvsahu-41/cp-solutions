@@ -1,0 +1,1 @@
+#include <bits/stdc++.h>using namespace std; int main() {	int x{};	cin>>x;	int a =x/10;	int b= x-10*a;		if(a>=b && a*b!=0){	    if(a%b==0){	        cout<<"YES"<<"\n";	    }	    else{	        cout<<"NO"<<"\n";	    }	}	else if(a*b!=0){	    if(b%a==0){	        cout<<"YES"<<"\n";	    }	    else{	        cout<<"NO"<<"\n";	    }	}	else{	    cout<<"YES"<<"\n";	}	return 0;}
