@@ -1,0 +1,21 @@
+{
+  "platform": "codeforces",
+  "problemId": "219158H",
+  "problemTitle": "H - Two numbers",
+  "problemUrl": "https://codeforces.com/contest/219158/problem/H",
+  "contestId": "219158",
+  "rating": null,
+  "tags": [
+    "Codeforces"
+  ],
+  "timeLimit": null,
+  "memoryLimit": null,
+  "submission": {
+    "submissionId": "404260452",
+    "verdict": "Accepted",
+    "language": "C++23 (GCC 14-64, msys2)",
+    "executionTime": null,
+    "memoryUsed": null,
+    "submittedAt": "2027-01-01T09:18:26.582Z"
+  }
+}
