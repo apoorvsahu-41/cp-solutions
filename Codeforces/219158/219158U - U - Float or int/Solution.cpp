@@ -1,0 +1,1 @@
+#include <bits/stdc++.h>using namespace std; void solve() {    int a{}, b{};    cin>>a>>b;     if(a<b){        a=a+b;        b=a-b;        a=a-b;    }     if(a%b==0){        cout<<"Multiples"<<"\n";    }    else{        cout<<"No Multiples"<<"\n";    }}       int main() {    ios_base::sync_with_stdio(false);    cin.tie(NULL);        solve();         return 0;}
