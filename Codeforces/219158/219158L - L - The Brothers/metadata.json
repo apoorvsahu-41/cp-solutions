@@ -1,0 +1,21 @@
+{
+  "platform": "codeforces",
+  "problemId": "219158L",
+  "problemTitle": "L - The Brothers",
+  "problemUrl": "https://codeforces.com/contest/219158/problem/L",
+  "contestId": "219158",
+  "rating": null,
+  "tags": [
+    "Codeforces"
+  ],
+  "timeLimit": null,
+  "memoryLimit": null,
+  "submission": {
+    "submissionId": "400657962",
+    "verdict": "Accepted",
+    "language": "C++23 (GCC 14-64, msys2)",
+    "executionTime": null,
+    "memoryUsed": null,
+    "submittedAt": "2027-01-01T07:54:50.034Z"
+  }
+}
