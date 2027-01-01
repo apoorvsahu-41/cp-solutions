@@ -1,0 +1,1 @@
+#include <bits/stdc++.h>using namespace std; void solve() {    long long b{}, a{}, p{}, q{};    cin>>a>>b;    if(a<10) p=a;    else p=a%10;    if(b<10) q=b;    else q=b%10;     cout<<p+q<<"\n";    }       int main() {    ios_base::sync_with_stdio(false);    cin.tie(NULL);        solve();         return 0;}
