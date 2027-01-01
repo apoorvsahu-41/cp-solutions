@@ -26,4 +26,5 @@ Automated solution tracker powered by **[CPBase](https://github.com/)**.
 | Codeforces | [219158G](https://codeforces.com/contest/219158/problem/G) | [219158G - G - Summation from 1 to N](Codeforces/219158/219158G - G - Summation from 1 to N) | `C++23 (GCC 14-64, msys2)` | - | - | 2027-01-01 |
 | Codeforces | [219158D](https://codeforces.com/contest/219158/problem/D) | [219158D - D -  Difference](Codeforces/219158/219158D - D -  Difference) | `C++23 (GCC 14-64, msys2)` | - | - | 2027-01-01 |
 | Codeforces | [219158H](https://codeforces.com/contest/219158/problem/H) | [219158H - H - Two numbers](Codeforces/219158/219158H - H - Two numbers) | `C++23 (GCC 14-64, msys2)` | - | - | 2027-01-01 |
+| Codeforces | [219158Y](https://codeforces.com/contest/219158/problem/Y) | [219158Y - Y - The last 2 digits](Codeforces/219158/219158Y - Y - The last 2 digits) | `C++23 (GCC 14-64, msys2)` | - | - | 2027-01-01 |
 <!-- cpbase-table-end -->
