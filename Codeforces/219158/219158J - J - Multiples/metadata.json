@@ -1,0 +1,21 @@
+{
+  "platform": "codeforces",
+  "problemId": "219158J",
+  "problemTitle": "J - Multiples",
+  "problemUrl": "https://codeforces.com/contest/219158/problem/J",
+  "contestId": "219158",
+  "rating": null,
+  "tags": [
+    "Codeforces"
+  ],
+  "timeLimit": null,
+  "memoryLimit": null,
+  "submission": {
+    "submissionId": "404296506",
+    "verdict": "Accepted",
+    "language": "C++23 (GCC 14-64, msys2)",
+    "executionTime": null,
+    "memoryUsed": null,
+    "submittedAt": "2027-01-01T16:12:41.844Z"
+  }
+}
